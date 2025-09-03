@@ -2,7 +2,7 @@
   "name": "betterjungletemples:floor_1_room",
   "fallback": "minecraft:empty",
   "elements": [
-    // Pressure plate rooms
+
     {
       "weight": 1,
       "element": {
@@ -48,7 +48,7 @@
         "element_type": "yungsapi:yung_single_element"
       }
     },
-    // Labyrinths
+
     {
       "weight": 1,
       "element": {

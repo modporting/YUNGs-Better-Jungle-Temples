@@ -31,7 +31,7 @@ public class EmptyDispenserProcessor extends StructureProcessor {
                                                              StructureTemplate.StructureBlockInfo blockInfoGlobal,
                                                              StructurePlaceSettings structurePlacementData) {
         if (blockInfoGlobal.state().is(Blocks.DISPENSER)) {
-            ListTag items = blockInfoGlobal.nbt().getList("Items", ListTag.TAG_COMPOUND);
+            ListTag items = blockInfoGlobal.nbt().getListOrEmpty("Items");
             if (items.isEmpty()) {
                 RandomSource randomSource = structurePlacementData.getRandom(blockInfoGlobal.pos());
                 for (int slot = 0; slot < 9; slot++) {
